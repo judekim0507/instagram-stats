@@ -1,0 +1,24 @@
+node_modules/
+out/
+dist/
+.vite/
+
+.DS_Store
+*.log
+*.local
+.env
+.env.*
+
+*.zip
+*.tar
+*.tar.gz
+
+# Keep raw Instagram exports out of this repo.
+ads_information/
+connections/
+logged_information/
+media/
+personal_information/
+preferences/
+security_and_login_information/
+your_instagram_activity/
