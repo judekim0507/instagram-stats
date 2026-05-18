@@ -20,6 +20,6 @@ a local web app to turn your instagram export zip into a stats dashboard.
 npm run dev
 ```
 
-`npm run build` builds the static site to `out/`.
+`npm run build` builds the static site to `dist/`.
 
 built with svelte, vite, tailwind v4, and jszip.

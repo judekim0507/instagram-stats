@@ -8,7 +8,7 @@ export default defineConfig({
   plugins: [svelte(), tailwindcss()],
   publicDir: "public",
   build: {
-    outDir: "out",
+    outDir: "dist",
     emptyOutDir: true,
     rollupOptions: {
       input: {
